@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "path": "BMC/IPMI Block Diagram.jpg",
+      "sha256": "b33bed7ae53c4fcffaeebea0ccc8e94170726bba731307912b8db1632761a241",
+      "source": "IPMI v2.0 Section 1.7 figure supplied by repository owner",
+      "publication_confirmed": "2026-12-19"
+    },
+    {
+      "path": "BMC/IPMI and the Management Software Stack.jpg",
+      "sha256": "4b67c36b66137a5fd5a4be0e6eb77dc48c8926a93e45d0293557a5a4ae596738",
+      "source": "IPMI v2.0 Section 1.7 figure supplied by repository owner",
+      "publication_confirmed": "2026-12-19"
+    }
+  ]
+}
