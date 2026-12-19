@@ -11,6 +11,20 @@
       "sha256": "4b67c36b66137a5fd5a4be0e6eb77dc48c8926a93e45d0293557a5a4ae596738",
       "source": "IPMI v2.0 Section 1.7 figure supplied by repository owner",
       "publication_confirmed": "2026-12-19"
+    },
+    {
+      "path": "BMC/ipmi-server-and-jbod-annotated.png",
+      "sha256": "0c1957f00ca2ec624c564b3499f718bd6bdc605ebe9a76f5af486e44d8630ec5",
+      "source": "AI-assisted educational annotation of two photographs from different devices; server: Toms Hardware / Patrick Kennedy; JBOD: TrueNAS Community / Psynapsx",
+      "source_urls": [
+        "https://www.tomshardware.com/reviews/supermicro-6027r-n3rf4-tyan-gn70-k7053-intel-r2208gz4gc,3150-3.html",
+        "https://cdn.mos.cms.futurecdn.net/AaYirzDmZLLnaMzFm3rpCh.jpg",
+        "https://www.truenas.com/community/threads/supermicro-847e26-rjbod1-cse-ptjbod-cb3-jbod-power-board-ipmi-compatibility.88781/",
+        "https://www.truenas.com/community/attachments/3-jpeg.43906/"
+      ],
+      "position_reference": "https://www.thomas-krenn.com/redx/tools/mb_download.php/mid.y563c6ed095478073/Manual_X9DRW_v1.0a_20120506.pdf#page=11",
+      "publication_confirmed": "2026-12-19",
+      "note": "Left: Supermicro 6027R-N3RF4+ with X9DRW-3LN4F+; right: CSE-PTJBOD-CB3 in a different JBOD chassis. No confirmed separate chassis management board is visible in the server photo; not evidence of a shared system or IPMB connection."
     }
   ]
 }
